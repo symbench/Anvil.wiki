@@ -1,0 +1,3 @@
+Welcome to the Anvil wiki!
+
+Anvil is an open source automated tool for finite element analysis (FEA) and computational fluid dynamics (CFD) analysis.TO this end, two open source tools FreeCAD (for CAD modeling) and openFOAM (for CFD analysis) is packaged in a docker container with interface with python. The tool is also integrated with the state of the art optimization packages and methods - including evolutionary algorithms like Genetic algorithms, NSGA-II , and AI based optimization method like Bayesian optimization. 
